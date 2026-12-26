@@ -90,7 +90,7 @@ Installing the package installs the app dependency. Running the installer config
     ```
     This command returns exit code `0` if the executable is found, and `1` otherwise. On macOS it additionally verifies that the launcher's interpreter/script pairing can actually start MoleditPy. Add `--exe-path <path>` to validate a specific location instead of searching.
 
-    For the complete list of directories scanned on Windows, macOS, and Linux, see [docs/path.md](docs/path.md).
+    For the complete list of directories scanned on Windows, macOS, and Linux, see [docs/path.md](https://github.com/HiroYokoyama/python_molecular_editor_installer/blob/main/docs/path.md).
 
 5.  **Print Version**
     To show the version of the installer:

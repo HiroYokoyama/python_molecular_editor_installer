@@ -17,7 +17,7 @@ When opening an Issue, please include:
 1.  Clone the repository.
 2.  Install the package in editable mode (recommended for development) or standard mode:
     ```bash
-    pip install -e .
+    pip install -e moleditpy-installer/
     ```
 3.  Install development dependencies as required by the project.
 
