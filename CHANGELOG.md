@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [4.1.0] - 2026-12-26
+
+### Added
+
+- Python 3.15 support, the same range as MoleditPy 5 (3.9–3.15).
+
 ## [4.0.0] - 2026-10-19
 
 ### Changed
